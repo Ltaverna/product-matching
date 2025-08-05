@@ -360,13 +360,6 @@ def save_match_result(codigo_prov, nombre_prod, precio, match, needs_review):
 3. Monitoreo y métricas
 4. Deploy en producción
 
-## Costos Estimados Mensuales
-
-- **OpenAI Embeddings:** ~$150/mes (100k productos + actualizaciones)
-- **PostgreSQL Cloud:** ~$200/mes (instancia optimizada)
-- **Servidor aplicación:** ~$100/mes
-- **Total:** ~$450/mes
-
 ## KPIs de Éxito
 
 - **Precisión objetivo:** >90% para scores >0.85
